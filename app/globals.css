@@ -210,7 +210,7 @@ figcaption{font-size:16px;color:var(--muted);margin-top:8px}
 .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
 .gallery button:hover img{transform:scale(1.05)}
 
-.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:start}
+.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-bottom:14px}
 .info .info-item{min-width:0}
 .info dt{display:flex;align-items:center;gap:8px;font:700 1.35rem var(--head);letter-spacing:.035em;margin-top:0;color:var(--blue);text-transform:uppercase}
@@ -223,7 +223,7 @@ figcaption{font-size:16px;color:var(--muted);margin-top:8px}
 .form-req-note{grid-column:1/-1;font-size:16px;font-weight:600;color:var(--muted);margin-bottom:4px}
 .form-summary-err{grid-column:1/-1;margin:0 0 8px;font-size:16px;font-weight:700;color:var(--red-d);line-height:1.45}
 .form-summary-err[hidden]{display:none!important}
-.info dd{margin-top:2px;overflow-wrap:anywhere;font-size:16px}.info dd a{color:var(--ink);text-decoration:none;transition:color .2s}.info dd a:hover{color:var(--blue);text-decoration:underline}
+.info dd{margin-top:2px;padding-left:28px;overflow-wrap:anywhere;font-size:16px}.info dd a{color:var(--ink);text-decoration:none;transition:color .2s}.info dd a:hover{color:var(--blue);text-decoration:underline}
 .map{margin-top:8px;width:100%;aspect-ratio:4/3;border:2px solid var(--line);border-radius:10px;background:#dfe3ea}
 form.cform{background:#fff;border:1px solid var(--line);border-top:6px solid var(--red);border-radius:10px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 14px 36px rgba(16,16,20,.14),0 4px 12px rgba(16,16,20,.08)}
 .field{display:flex;flex-direction:column;gap:5px}
@@ -266,7 +266,8 @@ footer li{margin-bottom:8px;font-size:16px}
 .page-hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:0;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.45)}
 .crumbs{background:#f7f5f0;padding:14px 0}
 .crumbs .wrap{width:min(1280px,calc(100% - var(--wrap-gutter)));margin-inline:auto}
-.cform-title{grid-column:1/-1;margin:0 0 4px;font-size:1.45rem;color:var(--ink)}
+.cform-title{grid-column:1/-1;margin:0 0 4px;font-size:clamp(1.85rem,3.2vw,2.5rem);color:var(--ink)}
+.cform-desc{grid-column:1/-1;margin:0 0 8px;font-size:16px;line-height:1.5;color:var(--muted);font-weight:400}
 .crumbs ol{display:flex;flex-wrap:wrap;align-items:center;gap:0;list-style:none;font:600 16px/1.4 var(--body);margin:0}
 .crumbs li{display:inline-flex;align-items:center;color:var(--muted)}
 .crumbs li:not(:last-child)::after{content:"/";margin:0 10px;opacity:.55;font-weight:500;color:var(--muted)}
