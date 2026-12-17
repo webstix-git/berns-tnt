@@ -35,7 +35,7 @@ header.site.scrolled,body.subview header.site{background:rgba(16,16,20,.94);back
 html.nav-open header.site,html.nav-open header.site.scrolled,html.nav-open body.subview header.site{z-index:50;backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(16,16,20,.96)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--hh);transition:height .3s ease}
 header.site.scrolled .bar,body.subview header.site .bar{height:78px}
-.brand{display:flex;align-items:center;gap:0;text-decoration:none;color:#fff;flex:none;text-shadow:0 2px 8px rgba(0,0,0,.65)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none;text-shadow:0 2px 8px rgba(0,0,0,.65)}
 .brand img{width:auto;max-width:280px;max-height:132px;height:auto;object-fit:contain;object-position:left center;filter:drop-shadow(0 2px 8px rgba(0,0,0,.6));transition:max-width .3s ease,max-height .3s ease}
 header.site.scrolled .brand img,body.subview header.site .brand img{max-width:136px;max-height:64px}
 .brand span{font:700 1.6rem/1.05 var(--head);letter-spacing:.035em;text-transform:uppercase;transition:font-size .3s ease}

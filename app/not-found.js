@@ -10,7 +10,7 @@ export default function NotFound() {
 
 <svg className="svg-defs" aria-hidden="true"><defs><filter id="grunge-text" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.04 0.18" numOctaves="3" seed="11" result="noise" /><feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" /></filter></defs></svg>
 <header className="site"><div className="wrap bar">
-<a className="brand" href="berns-tnt.html#home"><span>Bern's TNT<small>Bar &amp; Grill</small></span></a>
+<a className="brand" href="berns-tnt.html#home"><span>TNT's<small>Bar &amp; Grill</small></span></a>
 <nav className="main" aria-label="Main"><ul><li><a href="berns-tnt.html#home">Home</a></li><li><a href="berns-tnt.html#food">Food Menu</a></li><li><a href="berns-tnt.html#drinks">Drinks</a></li><li><a href="berns-tnt.html#contact">Contact Us</a></li></ul></nav>
 </div></header>
 
